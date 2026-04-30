@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.exp
+
+# Build output
+bin/
+obj/
+out/
+
+# vcpkg installed packages (per-machine)
+vcpkg_installed/
+
+# OS
+Thumbs.db
+.DS_Store

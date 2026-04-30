@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where vcpkg *)",
+      "Read(//c/vcpkg/**)",
+      "Bash(C:/Program Files/Microsoft Visual Studio/18/Community/VC/vcpkg/vcpkg.exe list *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\18\\\\Community\\\\VC\\\\vcpkg\\\\vcpkg.exe\" list)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(C:\\\\vcpkg\\\\vcpkg.exe list)",
+      "PowerShell(C:\\\\vcpkg\\\\vcpkg.exe integrate install)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\18\\\\Community\\\\MSBuild\\\\Current\\\\Bin\\\\MSBuild.exe\" \"C:\\\\VIsual Studio Projects\\\\Project2\\\\Project2.vcxproj\" /p:Configuration=Debug /p:Platform=x64 /v:minimal 2>&1)"
+    ]
+  }
+}
