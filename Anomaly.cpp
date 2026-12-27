@@ -3,28 +3,28 @@
 std::vector<Anomaly> makeAnomalySequence() {
     return {
         {
-            "SCP-173", "THE SCULPTURE", ContainClass::Euclid,
-            "Face cards (J, Q, K) are inert. They have stopped moving. Blink and they won't.",
+            "CASE 01", "THE DROWNED BELL", ContainClass::Euclid,
+            "A bell rings beneath the black water. Discarded cards return sodden; their echoes are weaker.",
             300, 3
         },
         {
-            "SCP-049", "THE PLAGUE DOCTOR", ContainClass::Euclid,
-            "Hearts carry the pestilence. All Heart cards deal zero chips this round.",
+            "CASE 02", "THE REDCAP", ContainClass::Euclid,
+            "It remembers your habits. Repeating a hand type feeds the thing.",
             500, 3
         },
         {
-            "SCP-093", "THE RED SEA OBJECT", ContainClass::Euclid,
-            "Only red cards (Hearts, Diamonds) contribute chips. The rest are consumed.",
+            "CASE 03", "THE PALE ARCHIVIST", ContainClass::Euclid,
+            "One record is missing from every hand. The blank space watches you back.",
             750, 4
         },
         {
-            "SCP-682", "THE HARD-TO-DESTROY REPTILE", ContainClass::Keter,
-            "Each hand you play, the threshold increases by 50. It adapts. It always adapts.",
+            "CASE 04", "THE MINOTAUR OF THE INDEX", ContainClass::Keter,
+            "The archive rearranges itself after every hand. No route stays straight.",
             1200, 4
         },
         {
-            "SCP-001", "[PENDING AUTHORIZATION]", ContainClass::Keter,
-            "All scoring rules are suspended. Only Royal Flush clears the threshold. Good luck.",
+            "CASE 05", "THE SLEEPER BELOW", ContainClass::Keter,
+            "The scoring rule is obscured. Each hand raises Revelation; at the threshold, reality shifts.",
             2500, 5
         },
     };
